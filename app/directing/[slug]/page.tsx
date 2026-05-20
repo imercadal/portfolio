@@ -20,7 +20,7 @@ export default async function MovieDetailPage({ params } : { params: Promise<Par
     }
 
     return(
-        <main className="min-h-screen bg-background py-8 pt-20">
+        <main className="min-h-screen bg-background py-8 pt-20 max-w-7xl mx-auto">
             <FilmProject project={movie} />
             <div className="flex justify-end pt-8 font-bold max-w-6xl mx-auto p-6">
               <Link href="/directing" className="flex items-center hover:text-yellow-500 transition-colors">

@@ -30,10 +30,18 @@ export default function Header() {
                     <nav className="hidden md:block">
                         <ul className="flex text-sm space-x-8">
                             <li>
-                                <Link href="/cinematography" className={`hover:text-gray-600 transition-colors ${
-                                    pathname === '/cinematography' ? 'font-bold' : ''
+                                <Link href="/performing-arts" className={`text-center hover:text-gray-600 transition-colors ${
+                                    pathname === '/performing-arts' ? 'font-bold' : ''
                                 }`}>
-                                CINEMATOGRAPHY
+                                <span className="block leading-tight">PERFORMING</span>
+                                <span className="block leading-tight">ARTS</span>
+                                </Link>
+                            </li>
+                            <li>
+                                <Link href="/narrative" className={`hover:text-gray-600 transition-colors ${
+                                    pathname === '/narrative' ? 'font-bold' : ''
+                                }`}>
+                                NARRATIVE
                                 </Link>
                             </li>
                             <li>
@@ -65,6 +73,15 @@ export default function Header() {
                 {isOpen && (
                     <nav className="fixed md:hidden pt-4 pb-2 inset-0 z-50">
                         <ul className="flex flex-col space-y-4">
+                            <li>
+                                <Link
+                                href="/performing-arts"
+                                className="block py-2 hover:text-orange-500 transition-colors"
+                                onClick={() => setIsOpen(false)}
+                                >
+                                PERFORMING ARTS
+                                </Link>
+                            </li>
                             <li>
                                 <Link
                                 href="/cinematography"
