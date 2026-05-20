@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 export default function PerformingArts() {
     return (
         <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-0 py-16 pt-30 min-h-[90vh]">
-            <h1 className="text-xl font-bold mb-12 tracking-wide uppercase">Performing Arts</h1>
-            <div className="max-w-2xl mx-auto">
+            <h1 className="text-xl font-bold mb-12 tracking-wide uppercase">Videographer and Editor Reel - Performing Arts</h1>
+            <div className="max-w-4xl mx-auto">
                 <div style={{ padding: "56.25% 0 0 0", position: "relative" }}>
                     <iframe
                         src="https://player.vimeo.com/video/1193846930?badge=0&autopause=0&player_id=0&app_id=58479"
