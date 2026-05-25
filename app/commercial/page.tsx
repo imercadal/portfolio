@@ -36,6 +36,9 @@ export default function Commercial(){
                                 <p className="text-sm text-gray-900 text-center drop-shadow-sm">
                                     {project.mediaOutlet}
                                 </p>
+                                <span className="mt-4 px-3 py-1 text-xs font-semibold text-gray-900  uppercase tracking-widest">
+                                    {project.roles}
+                                </span>
                             </div>
                         </a>
                     );

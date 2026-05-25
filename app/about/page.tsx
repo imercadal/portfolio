@@ -18,9 +18,7 @@ export default function About() {
                     <div className="space-y-6 text-sm">
                         <p className="text-base font-bold">Hi! I&apos;m Irene, a filmmaker  and interdisciplinary artist.</p>
                         <p>
-                            My <Link href='/directing' className="font-bold">films</Link> explore a variety of topics, 
-                            including environmentalism, power dynamics and social justice, and I&apos;m particularly interested 
-                            in exploring the female gaze.
+                            My <Link href='/directing' className="font-bold">films</Link> explore a variety of topics through a female lens, including environmentalism, power dynamics and social justice.
                         </p>
                         <p>
                             My debut feature film <Link href='/directing/aguas-y-restos' className="font-bold">Aguas y restos</Link> is in development 
@@ -30,8 +28,8 @@ export default function About() {
                             within the company I&apos;m a part of, <a href="https://glitchworks.org/" rel="noopener noreferrer" className="font-bold"> Glitch</a>.
                         </p>
                         <p>
-                            I grew up in Talca, Chile, and  I&apos;ve been living in NYC for the past seven years. In that period, I&apos;ve graduated with a Film MFA 
-                            from NYU Tisch and I&apos;ve been Director of Photography on numerous short narrative films. My work is shaped by my bachelor degree 
+                            I grew up in Talca, Chile, and  I&apos;ve been living in NYC for the past eight years. In that period, I&apos;ve graduated with a Film MFA 
+                            from NYU Tisch and I&apos;ve worked as Cinematographer, Editor and Producer on commercial, editorial, vertical, and narrative projects. My work is shaped by my bachelor degree 
                             in film aesthetics, and my previous work in documentary film back in Chile.
                         </p>
                         <p>
@@ -110,11 +108,12 @@ export default function About() {
 
                 <div className="mt-10">
                     <a
-                        href="/Irene-Mercadal-Resume.pdf"
-                        download
-                        className="inline-block border border-current px-6 py-2 text-sm hover:bg-black hover:text-white transition-colors"
+                        href="https://vimeo.com/548704320?fl=ls&fe=ec"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="tracking-widest inline-block border border-current px-6 py-2 text-xs hover:bg-black hover:text-white transition-colors"
                     >
-                        Download Resume
+                        WATCH CINEMATOGRAPHY REEL
                     </a>
                 </div>
             </div>

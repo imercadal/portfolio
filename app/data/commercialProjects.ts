@@ -46,7 +46,7 @@ export const commercialProjects : CommercialProject[] = [
     {
         id: 4,
         title: "American Express Customer Success Stories: Julie Pauly, The Able Baker",
-        roles: "Assistant Camera & Gaffer",
+        roles: "Gaffer & Assistant Camera",
         slug: "amex-15-stories-julie-pauly-the-able-baker",
         category: "Customer Stories",
         year: 2025,
