@@ -53,7 +53,7 @@ export default function FilmProject({ project }: FilmProjectProps) {
           </div>
 
           {/* Film Info */}
-          <div className="space-y-6">
+          <div className="space-y-6 pt-16">
             <div>
               <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-2">{project.title}</h1>
               {project.duration ?
@@ -69,7 +69,7 @@ export default function FilmProject({ project }: FilmProjectProps) {
             </div>
               {project.festivals && project.festivals.length > 0 && (
                 <div className="mt-2 flex">
-                  <p className="inline text-xs pr-6">Official Selections & Awards </p>
+                  <p className="inline text-xs pr-5">Official Selections & Awards </p>
                   <div>
                     {project.festivals.map((festival, index) => (
                       <p key={index} className="text-xs pr-2 pb-1">
@@ -86,7 +86,7 @@ export default function FilmProject({ project }: FilmProjectProps) {
               <div className="space-y-3">
                 {project.credits.map(
                   (credit: NonNullable<Project["credits"]>[number], index: number) => (
-                  <div key={index} className="text-xs flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+                  <div key={index} className="text-xs flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-5">
                     <span className="font-medium text-foreground min-w-0 sm:min-w-[120px]">{credit.role}:</span>
                     <span className="text-muted-foreground">{credit.name}</span>
                   </div>

@@ -38,8 +38,8 @@ export default function Header() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/narrative" className={`hover:text-gray-600 transition-colors ${
-                                    pathname === '/narrative' ? 'font-bold' : ''
+                                <Link href="/cinematography" className={`hover:text-gray-600 transition-colors ${
+                                    pathname === '/cinematography' ? 'font-bold' : ''
                                 }`}>
                                 NARRATIVE
                                 </Link>
@@ -52,17 +52,17 @@ export default function Header() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/about" className={`hover:text-gray-600 transition-colors ${
-                                    pathname === '/about' ? 'font-bold' : ''
-                                }`}>
-                                ABOUT
-                                </Link>
-                            </li>
-                            <li>
                                 <Link href="/other" className={`hover:text-gray-600 transition-colors ${
                                     pathname === '/other' ? 'font-bold' : ''
                                 }`}>
                                 OTHER
+                                </Link>
+                            </li>
+                            <li>
+                                <Link href="/about" className={`hover:text-gray-600 transition-colors ${
+                                    pathname === '/about' ? 'font-bold' : ''
+                                }`}>
+                                ABOUT
                                 </Link>
                             </li>
                         </ul>

@@ -146,14 +146,15 @@ export const projects : Project[] = [
         slug: "entre-tormentas",
         category: "narrative",
         year: 2025,
-        duration: 13,
+        duration: 14,
         country: "Puerto Rico",
-        festivals: ["SXSW" , "New Orleans International Film Festival", "Mar del Plata International Film Festival", "Shorts Mexico", "Vermont International Film Festival", "FEST - New Directors/New Films Festival", "Curta Kinoforum - São Paulo International Short Film Festival", "International Short Film Festival of Cyprus"],
+        festivals: ["SXSW - World Premiere" , "New Orleans International Film Festival - Jury Special Mention", "Mar del Plata International Film Festival", "Shorts Mexico - Special Mention", "Leeds International Film Festival", "Vermont International Film Festival", "FEST - New Directors/New Films Festival", "Curta Kinoforum - São Paulo International Short Film Festival", "International Short Film Festival of Cyprus"],
         logline:
         "After a hurricane ravaged his hometown, a grieving man breaks into an off-limits cemetery to rescue the lost remains of his brother in order to give him a proper burial.",
         credits: [
             { role: "Director", name: "Fran Zayas" },
-            { role: "Producer", name: "Fran Zayas, José Manuel Vélez, Surhail Navarro" },
+            { role: "Producers", name: "Fran Zayas, José Manuel Vélez, Surhail Navarro" },
+            { role: "Executive Producers", name: "Spike Lee, Cary Fukunaga" },
             { role: "Cast", name: "José Eugenio Fernández, Magaly Carrasquillo, Eddie Díaz" },
             { role: "Cinematographer", name: "Irene Mercadal" },
             { role: "Editor", name: "Paul Wyderka, Fran Zayas" },

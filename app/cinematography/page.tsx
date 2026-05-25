@@ -30,7 +30,7 @@ export default function Cinematography() {
                 isPlaying ? "opacity-0 pointer-events-none" : "opacity-100"
               }`}
             >
-              <h1 className="text-xl tracking-wider text-gray-300">REEL 2025</h1>
+              <h1 className="text-xl tracking-wider text-gray-300">CINEMATOGRAPHY REEL 2025</h1>
             </div>
           </div>
           <h1 className="text-2xl font-semibold my-1 pt-4 tracking-wide">NARRATIVE</h1>
