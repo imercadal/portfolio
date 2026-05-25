@@ -9,7 +9,7 @@ function getThumbnail(embedUrl: string | undefined, mainImage: string ): string 
 export default function Commercial(){
     return(
         <div className="container mx-auto px-8 sm:px-4 pt-24 pb-0 sm:py-24">
-            <h1 className="text-xl font-bold mb-12 tracking-wide text-right">EDITORIAL & SERIES</h1>
+            <h1 className="text-xl font-bold mb-12 tracking-wide text-right">EDITORIAL & CORPORATE</h1>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-2 sm:gap-y-0">
                 {commercialProjects.map((project) => {
                     const thumbnailUrl = getThumbnail(project.embedUrl, project.mainImage);
