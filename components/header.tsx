@@ -30,25 +30,25 @@ export default function Header() {
                     <nav className="hidden md:block">
                         <ul className="flex text-sm space-x-8">
                             <li>
-                                <Link href="/performing-arts" className={`text-center hover:text-gray-600 transition-colors ${
-                                    pathname === '/performing-arts' ? 'font-bold' : ''
+                                <Link href="/commercial" className={`hover:text-gray-600 transition-colors ${
+                                    pathname === '/commercial' ? 'font-bold' : ''
                                 }`}>
-                                <span className="block leading-tight">PERFORMING</span>
-                                <span className="block leading-tight">ARTS</span>
-                                </Link>
-                            </li>
-                            <li>
-                                <Link href="/cinematography" className={`hover:text-gray-600 transition-colors ${
-                                    pathname === '/cinematography' ? 'font-bold' : ''
-                                }`}>
-                                NARRATIVE
+                                COMMERCIAL
                                 </Link>
                             </li>
                             <li>
                                 <Link href="/directing" className={`hover:text-gray-600 transition-colors ${
                                     pathname === '/directing' ? 'font-bold' : ''
                                 }`}>
-                                DIRECTING
+                                INDIE
+                                </Link>
+                            </li>
+                            <li>
+                                <Link href="/performing-arts" className={`text-center hover:text-gray-600 transition-colors ${
+                                    pathname === '/performing-arts' ? 'font-bold' : ''
+                                }`}>
+                                <span className="block leading-tight">PERFORMING</span>
+                                <span className="block leading-tight">ARTS</span>
                                 </Link>
                             </li>
                             <li>

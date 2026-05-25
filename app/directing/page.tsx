@@ -6,7 +6,7 @@ const directedProjects = projects.filter(p => p.roles?.includes("Director")).sor
 
 export default function Directing(){
     return(
-            <div className="container mx-auto px-4 py-24">
+            <div className="container mx-auto px-6 sm:px-4 py-24">
                 <h1 className="text-xl font-bold mb-12 tracking-wide text-right">NARRATIVE AND DOCUMENTARY FILMS</h1>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
                     {directedProjects.map((project) => (

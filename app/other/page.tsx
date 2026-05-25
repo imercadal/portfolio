@@ -10,7 +10,7 @@ export default function DiveDeeper(){
                 <title>Irene Mercadal | Other</title>
                 <meta name="description" content="Irene Mercadal is a filmmaker, cinematographer, and interdisciplinary artist based in NYC. Film MFA from NYU Tisch, director of Aguas y restos, and member of Glitch."/>
             </Head>
-            <div className="container mx-auto max-w-6xl min-h-[90vh] px-4 sm:px-6 lg:px-0 py-16 pt-30">
+            <div className="container mx-auto max-w-6xl min-h-[90vh] px-6 lg:px-0 py-16 pt-30">
                 <h1 className='py-4 text-xl uppercase font-bold tracking-widest'>Other projects</h1>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
                 {otherProjects.map((project) => (

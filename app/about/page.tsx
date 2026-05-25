@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function About() {
     return (
         <>
-            <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-0 py-16 pt-30">
+            <div className="container mx-auto max-w-6xl px-6 lg:px-0 py-16 pt-30">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mx-auto">
                     <div className="relative aspect-[3/4] w-full sm:w-1/2 md:w-full mx-auto sm:px-0 max-h-[80vh]">
                         <Image src="/10_Irenes-headshot.webp" alt="Irene Mercadal" fill className="object-cover" />

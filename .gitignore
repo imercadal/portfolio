@@ -1,2 +1,12 @@
 node_modules
 .next/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Docker
+.dockerignore
+Dockerfile
+compose.yaml
+compose.debug.yaml
