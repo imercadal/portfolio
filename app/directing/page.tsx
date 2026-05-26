@@ -2,14 +2,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { projects } from '../data/projects';
 
-const directedProjects = projects.filter(p => p.roles?.includes("Director")).sort((a, b) => a.id - b.id)
+const sortedProjects = projects.sort((a, b) => a.id - b.id)
 
 export default function Directing(){
     return(
             <div className="container mx-auto px-6 sm:px-4 py-24">
                 <h1 className="text-xl font-bold mb-12 tracking-wide text-right">NARRATIVE AND DOCUMENTARY FILMS</h1>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-                    {directedProjects.map((project) => (
+                    {sortedProjects.map((project) => (
                         <div key={project.id} className="relative aspect-square overflow-hidden group">
                                 <Image
                                     src={project.mainImage || "/placeholder.svg"}
