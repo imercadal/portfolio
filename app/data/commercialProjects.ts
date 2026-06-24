@@ -17,6 +17,20 @@ export const commercialProjects : CommercialProject[] = [
     },
     {
         id: 2,
+        title: "How EJAE & Arden Cho Became Rumi in KPop Demon Hunters",
+        roles: "Camera Operator",
+        slug: "ejae-and-arden-cho-became-rumi-in-kpop-demon-hunters",
+        category: "Editorial",
+        year: 2025,
+        country: "US",
+        description: "E.J.A.E. and Arden Cho discuss the creative process behind bringing the character Rumi to life for the animated film. They share personal experiences connecting with the character's struggles and the collaborative effort behind the original music.",
+        mediaOutlet: "TEEN Vogue, Condé Nast",
+        mainImage: "/Ajae_and_Arden_Cho.png",
+        urlToItem: "https://youtu.be/2IGisXktDRs",
+        embedUrl: "https://www.youtube.com/embed/2IGisXktDRs?si=c-zsVAgXQuD9Zg81"
+    },
+    {
+        id: 3,
         title: "Bowen Yang Gets a Drag Makeover From Jan Sport",
         roles: "Camera Operator",
         slug: "bowen-yang-gets-a-drag-makeover-from-jan-sport-them",
@@ -30,7 +44,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/_G7AHua8-MI?si=8tH8wdsKmjOqG7On"
     },
     {
-        id: 3,
+        id: 4,
         title: "Adriana Lima, Jasmine Tookes, and Lily Aldridge Take the Hot Seat",
         roles: "Camera Operator",
         slug: "where-is-the-lie",
@@ -44,7 +58,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/ffYcGHQ51Hs?si=2D6OLId_ZgH14hqv"
     },
     {
-        id: 4,
+        id: 5,
         title: "American Express Customer Success Stories: Julie Pauly, The Able Baker",
         roles: "Gaffer & Assistant Camera",
         slug: "amex-15-stories-julie-pauly-the-able-baker",
