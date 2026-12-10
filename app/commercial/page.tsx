@@ -1,9 +1,9 @@
 import Image from 'next/image';
 import { commercialProjects } from '@/app/data/commercialProjects';
 
-function getThumbnail(embedUrl: string | undefined, mainImage: string ): string {
+function getThumbnail(embedUrl: string | undefined, mainImage: string | undefined ): string {
     const id = embedUrl?.match(/youtube\.com\/embed\/([a-zA-Z0-9_-]+)/)?.[1];
-    return id ? `https://img.youtube.com/vi/${id}/maxresdefault.jpg` : mainImage;
+    return id ? `https://img.youtube.com/vi/${id}/maxresdefault.jpg` : mainImage || "/placeholder.svg";
 }
 
 export default function Commercial(){

@@ -3,6 +3,20 @@ import { CommercialProject } from "../types/commercialProject";
 export const commercialProjects : CommercialProject[] = [
     {
         id: 1,
+        title: 'Julianne Moore on Her "Purple-Themed" Wedding',
+        roles: "Camera Operator/Lights",
+        slug: "julianne-moore-on-her-purple-themed-wedding",
+        category: "Editorial",
+        year: 2026,
+        country: "US",
+        description: "Julianne Moore has spent decades perfecting her signature look. In this episode of “Fashion Flashback,” the Academy Award-winning actress looks back on some of her most iconic looks, from the DIY red carpet style of the ‘90s to her most memorable Met Gala moments. Watch as our October cover star revisits the “teeny tops” she wore as Amber Waves in ‘Boogie Nights,’ the sequined Chanel gown Karl Lagerfeld custom made for her, and the dazzling Bottega Veneta gown she wore to the Venice Film Festival. Plus, she talks all things Tom Ford, from sporting his designs to starring in his first feature film, and reveals the story behind her famous purple wedding dress.",
+        mediaOutlet: "Fashion Flashback | Harper's BAZAAR, Hearst Magazines",
+        mainImage: "/julienne-moore-hearst.png",
+        urlToItem: "https://www.youtube.com/watch?v=KhvpEaHK6Q4",
+        embedUrl: "https://www.youtube.com/embed/KhvpEaHK6Q4?si=C7zeDZAmtpizZDH5"
+    },
+    {
+        id: 2,
         title: "Bella Ramsey Plays the Video Game of Their Life",
         roles: "Cinematographer",
         slug: "bella-ramsey-plays-the-video-game-of-their-life",
@@ -16,7 +30,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/2X9A977LSH8?si=Nnk5ZDqwW7U9vAkD"
     },
     {
-        id: 2,
+        id: 3,
         title: "How EJAE & Arden Cho Became Rumi in KPop Demon Hunters",
         roles: "Camera Operator",
         slug: "ejae-and-arden-cho-became-rumi-in-kpop-demon-hunters",
@@ -30,7 +44,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/2IGisXktDRs?si=c-zsVAgXQuD9Zg81"
     },
     {
-        id: 3,
+        id: 4,
         title: "Bowen Yang Gets a Drag Makeover From Jan Sport",
         roles: "Camera Operator",
         slug: "bowen-yang-gets-a-drag-makeover-from-jan-sport-them",
@@ -44,7 +58,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/_G7AHua8-MI?si=8tH8wdsKmjOqG7On"
     },
     {
-        id: 4,
+        id: 5,
         title: "Adriana Lima, Jasmine Tookes, and Lily Aldridge Take the Hot Seat",
         roles: "Camera Operator",
         slug: "where-is-the-lie",
@@ -58,7 +72,7 @@ export const commercialProjects : CommercialProject[] = [
         embedUrl: "https://www.youtube.com/embed/ffYcGHQ51Hs?si=2D6OLId_ZgH14hqv"
     },
     {
-        id: 5,
+        id: 6,
         title: "American Express Customer Success Stories: Julie Pauly, The Able Baker",
         roles: "Gaffer & Assistant Camera",
         slug: "amex-15-stories-julie-pauly-the-able-baker",
