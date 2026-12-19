@@ -10,7 +10,7 @@ export const otherProjects : Project[] = [
         year: 2022,
         country: "NYC",
         logline: "Super 16 mm Film, Audio Recordings, AI-Generated Transcriptions & Data Extraction, Data Analysis. Shown as part of the This Is Not a Drill Exhibition on technology, the climate emergency, equity, and creative practice.",
-        mainImage: "/TINAD_1.jpg",
+        mainImage: "/TINAD_1.webp",
         urlToItem: [{ title: "TINAD website", url: "https://nyu.manifoldapp.org/projects/this-is-not-a-drill-exhibition-catalog"}],
     }, 
     {
@@ -26,7 +26,7 @@ export const otherProjects : Project[] = [
             { role: "Hosting & Audio by", name: "Irene Mercadal" },
             { role: "Music by", name: "Benjamin Griffiths" },
         ],
-        mainImage: "/Poster_T2_gradient.png",
+        mainImage: "/Poster_T2_gradient.webp",
         urlToItem: [
             { title: "Apple Music", url: "https://podcasts.apple.com/us/podcast/pare-de-sufrir/id1650451493"},
             { title: "Spotify", url: "https://open.spotify.com/show/4C3I14E2S0y2U4Gcy49xso?si=331808d13d794908"}
@@ -44,7 +44,7 @@ export const otherProjects : Project[] = [
         credits: [            
             { role: "Technologies", name: "JS, TS, Node.js, React, Next.js, TailwindCSS, i18n, REST APIs, Git, Sanity CMS, AWS, Axios, JQuery, Vercel, Material UI, Framer Motion." }
         ],
-        mainImage: "/dev2.png",
+        mainImage: "/dev2.webp",
         urlToItem: [
             { title: "GO TO PORTFOLIO", url: "https://irenemercadal.dev"}
         ],
