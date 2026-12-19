@@ -19,7 +19,7 @@ export default function Directing(){
                                 />
                                 <span className='absolute z-10 inset-0 bg-gray-400 mix-blend-screen opacity-0 group-hover:opacity-60 transition-opacity duration-300'></span>
                                 <h1 className='absolute inset-0 flex items-center justify-center z-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300'> 
-                                    <Link href={`/directing/${project.slug}`} key={project.id} className="text-xl font-bold text-gray-900 uppercase tracking-wider drop-shadow-sm">
+                                    <Link href={`/directing/${project.slug}`} key={project.id} className="text-3xl font-bold text-pink-700 uppercase tracking-wider drop-shadow-lg">
                                         {project.title}
                                     </Link>
                                 </h1>

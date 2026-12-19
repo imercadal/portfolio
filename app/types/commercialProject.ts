@@ -11,7 +11,7 @@ export interface CommercialProject {
     status?: string;
     description: string;
     mediaOutlet: string;
-    mainImage: string;
+    mainImage?: string;
     urlToItem?: string;
     embedUrl?: string;
 }

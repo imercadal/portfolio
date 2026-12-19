@@ -21,8 +21,8 @@ export const projects : Project[] = [
             { role: "Jaime", name: "David Gaete" },
             { role: "Karla", name: "Paula Ureta" }
         ],
-        mainImage: "/570_PQLP_1.png",
-        poster: "/571_PQLP_poster_1.jpg"
+        mainImage: "/570_PQLP_1.webp",
+        poster: "/571_PQLP_poster_1.webp"
     },
     {
         id: 11,
@@ -44,9 +44,9 @@ export const projects : Project[] = [
             { role: "Editor", name: "Orsolya Szánthó, Irene Mercadal" },
             { role: "Production Company", name: "Glitch & Desvelo" },
         ],
-        mainImage: "/537-B_Babysteps.jpg",
-        poster: "/530_Babysteps_Poster.png",
-        stills: ["/534_Babysteps.png", "/533_Babysteps.png", "/536_Babysteps.png", "/532_Babysteps.png"]
+        mainImage: "/537-B_Babysteps.webp",
+        poster: "/530_Babysteps_Poster.webp",
+        stills: ["/534_Babysteps.webp", "/533_Babysteps.webp", "/536_Babysteps.webp", "/532_Babysteps.webp"]
     },    
     {
         id: 12,
@@ -63,8 +63,8 @@ export const projects : Project[] = [
             { role: "Director", name: "Irene Mercadal" },
             { role: "Producer", name: "Fran Zayas" }
         ],
-        mainImage: "/511_AyR.jpeg",
-        poster: "/516_AyR.jpg",
+        mainImage: "/511_AyR.webp",
+        poster: "/516_AyR.webp",
     },    
     {
         id: 13,
@@ -84,9 +84,9 @@ export const projects : Project[] = [
             { role: "Cinematographer", name: "Mark Ingber" },
             { role: "Production Designer", name: "Maria Feuereisen" },
         ],
-        mainImage: "/502_WL.png",
-        poster: "/500_WL_Poster.png",
-        stills: ["/502_WL.png", "/503_WL.png", "/504_WL.png", "/505_WL.png"]
+        mainImage: "/502_WL.webp",
+        poster: "/500_WL_Poster.webp",
+        stills: ["/502_WL.webp", "/503_WL.webp", "/504_WL.webp", "/505_WL.webp"]
     },
     {
         id: 14,
@@ -103,9 +103,9 @@ export const projects : Project[] = [
             { role: "Producer", name: "Fran Zayas" },
             { role: "Cast", name: "Branden Lindsay, Julie Benko, Jennifer Mogbock, James Henry" }
         ],
-        mainImage: "/542_Alberto.jpeg",
-        poster: "/541_Alberto.jpeg",
-        stills: ["/542_Alberto.jpeg", "/543_Alberto.jpeg", "/544_Alberto.jpeg", "/545_Alberto.jpeg"]
+        mainImage: "/542_Alberto.webp",
+        poster: "/541_Alberto.webp",
+        stills: ["/542_Alberto.webp", "/543_Alberto.webp", "/544_Alberto.webp", "/545_Alberto.webp"]
     },
     {
         id: 15,
@@ -120,9 +120,9 @@ export const projects : Project[] = [
         credits: [            
             { role: "Director", name: "Irene Mercadal" }
         ],
-        mainImage: "/520_Barriodeperros.png",
-        poster: "/520_Barriodeperros.png",
-        stills: ["/521_Barriodeperros.png", "/522_Barriodeperros.png", "/523_Barriodeperros.png", "/524_Barriodeperros.png"]
+        mainImage: "/520_Barriodeperros.webp",
+        poster: "/520_Barriodeperros.webp",
+        stills: ["/521_Barriodeperros.webp", "/522_Barriodeperros.webp", "/523_Barriodeperros.webp", "/524_Barriodeperros.webp"]
     },
     {
         id: 16,
@@ -136,8 +136,8 @@ export const projects : Project[] = [
         credits: [            
             { role: "Director & Camera", name: "Irene Mercadal" }
         ],
-        mainImage: "/560_Lapesca-square.png",
-        poster: "/563_Lapesca_poster.png"
+        mainImage: "/560_Lapesca-square.webp",
+        poster: "/563_Lapesca_poster.webp"
     },
  {
         id: 10,
@@ -211,8 +211,8 @@ export const projects : Project[] = [
             { role: "Cast", name: "Jueun Kang, Esther Hur" },
         ],
         mainImage: "/120_pusher-1.webp",
-        poster: "/125_pusher.jpeg",
-        stills: ["/124_pusher.jpeg", "/123_pusher.jpeg",  "/128_pusher.jpeg", "/126_pusher.jpeg",  "/122-1_pusher.jpeg", "/127_pusher.jpeg", "/129B_pusher.jpeg", "/123-2_pusher.jpeg"]
+        poster: "/125_pusher.webp",
+        stills: ["/124_pusher.webp", "/123_pusher.webp",  "/128_pusher.webp", "/126_pusher.webp",  "/122-1_pusher.webp", "/127_pusher.webp", "/129B_pusher.webp", "/123-2_pusher.webp"]
     },
     {
         id: 13,
@@ -231,9 +231,9 @@ export const projects : Project[] = [
             { role: "Cinematographer", name: "Irene Mercadal" },
             { role: "Cast", name: "Clio Barrett, Julyana Soelistyo" },
         ],
-        mainImage: "/160_Grandma-and-I.jpg",
-        poster: "/161_Grandma-and-I.jpg",
-        stills: ["/163_Grandma-and-I.jpg", "/160_Grandma-and-I.jpg",  "/165_Grandma-and-I.jpg", "/164_Grandma-and-I.jpg"]
+        mainImage: "/160_Grandma-and-I.webp",
+        poster: "/161_Grandma-and-I.webp",
+        stills: ["/163_Grandma-and-I.webp", "/160_Grandma-and-I.webp",  "/165_Grandma-and-I.webp", "/164_Grandma-and-I.webp"]
     },
     {
         id: 14,
@@ -251,9 +251,9 @@ export const projects : Project[] = [
             { role: "Cinematographer", name: "Irene Mercadal" },
             { role: "Cast", name: "Clio Barrett, Julyana Soelistyo" },
         ],
-        mainImage: "/130_scoby.jpg",
-        poster: "/130_scoby.jpg",
-        stills: ["/130_scoby.jpg", "/130_scoby.jpg",  "/130_scoby.jpg", "/130_scoby.jpg"]
+        mainImage: "/130_scoby.webp",
+        poster: "/130_scoby.webp",
+        stills: ["/130_scoby.webp", "/130_scoby.webp",  "/130_scoby.webp", "/130_scoby.webp"]
     },
     {
         id: 15,
@@ -272,8 +272,8 @@ export const projects : Project[] = [
             { role: "Written by", name: "Yumeng Han" },
             { role: "Cinematographer", name: "Irene Mercadal" },
         ],
-        mainImage: "/180_AToyCar.png",
-        poster: "/180_AToyCar.png",
-        stills: ["/181_AToyCar.png", "/182_AToyCar.png",  "/183_AToyCar.png", "/184_AToyCar.png"]
+        mainImage: "/180_AToyCar.webp",
+        poster: "/180_AToyCar.webp",
+        stills: ["/181_AToyCar.webp", "/182_AToyCar.webp",  "/183_AToyCar.webp", "/184_AToyCar.webp"]
     }
 ];
